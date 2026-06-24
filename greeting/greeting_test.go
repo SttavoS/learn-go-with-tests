@@ -2,8 +2,8 @@ package greeting
 
 import "testing"
 
-func TestGreeting(t *testing.T) {
-	got := Greeting("Gustavo")
+func TestGreet(t *testing.T) {
+	got := Greet("Gustavo")
 	want := "Hello, Gustavo"
 
 	if got != want {

@@ -1,5 +1,5 @@
 package greeting
 
-func Greeting(name string) string {
+func Greet(name string) string {
 	return "Hello, " + name
 }
